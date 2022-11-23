@@ -4,3 +4,4 @@ This wiki is currently under construction, and will periodically be updated with
 
 * [Lists](https://github.com/dibsonthis/Glide/wiki/Lists)
 * [Objects](https://github.com/dibsonthis/Glide/wiki/Objects)
+* [Functions](https://github.com/dibsonthis/Glide/wiki/Functions)

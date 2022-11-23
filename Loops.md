@@ -1,5 +1,7 @@
 There are two different types of loop in Glide: for loops and while loops.
 
+Both types of loops can be ended early using the _break_ keyword.
+
 # While loops
 
 ```c++

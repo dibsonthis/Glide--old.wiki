@@ -94,7 +94,7 @@ x = @{
 
 ## Exposed variables
 
-Objects in Glide expose a few helper variables: _keys, _values, _items
+Objects in Glide expose a few helper variables: _keys, _values, _items, _name
 
 ```c++
 x = @{
@@ -105,6 +105,7 @@ x = @{
 x._keys // ["name" "age"]
 x._values // ["John" 45]
 x._items // [@{name: "John"} @{age: 45}]
+x._name // x
 ```
 
 ## _this_ context variable

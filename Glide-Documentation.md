@@ -2,4 +2,4 @@ This wiki is currently under construction, and will periodically be updated with
 
 # Data Structures
 
-[https://github.com/dibsonthis/Glide/wiki/Objects](Objects)
+[Objects](https://github.com/dibsonthis/Glide/wiki/Objects)

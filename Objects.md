@@ -1,8 +1,6 @@
 Objects in Glide are similar in many aspects to objects found in other languages like Javascript. An object can have both properties and functions.
 
-## Syntax
-
-### Creating objects
+## Creating objects
 
 Objects are created using the @{} syntax. The reason for this distinction, and instead of using {}, is because {} denotes a scoped block of code.
 
@@ -36,7 +34,7 @@ x = @{
 }
 ```
 
-### Accessing properties
+## Accessing properties
 
 Properties can be accessed through dot notation or through dot bracket notation:
 
@@ -51,7 +49,7 @@ Accessing a property that does not exist returns an Empty value:
 x.address // Empty
 ```
 
-### Mutating objects
+## Mutating objects
 
 Objects in Glide are mutable and their properties can be updated at any time:
 
@@ -81,7 +79,7 @@ count.c += 1 // creates the property c as 1
 
 The above works because in Glide, if we add an Empty value to a defined value, we simply return back the defined value. So adding count.c (which is empty) to 1 simply yields 1.
 
-### Nesting
+## Nesting
 
 Objects can also be nested:
 
@@ -94,7 +92,7 @@ x = @{
 }
 ```
 
-### Exposed variables
+## Exposed variables
 
 Objects in Glide expose a few helper variables: _keys, _values, _items
 
@@ -109,7 +107,7 @@ x._values // ["John" 45]
 x._items // [@{name: "John"} @{age: 45}]
 ```
 
-### _this_ context variable
+## _this_ context variable
 
 When defining functions inside an object, these functions expose the variable _this_ which refers to the object itself. This allows functions to reference the current object and its properties:
 

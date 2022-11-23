@@ -8,7 +8,7 @@ x = 12
 if [x > 10] => { print["YAY"] }
 ```
 
-# If Blocks
+# If Block
 
 If blocks act as switch statements and if/else if/else blocks combined. Once a case is matched, the code block is evaluated and the if block exits. If no matching statement is found, the default code block is evaluated.
 

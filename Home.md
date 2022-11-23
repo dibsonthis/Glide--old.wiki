@@ -11,4 +11,7 @@ This wiki is currently under construction, and will periodically be updated with
 
 ## Built-in Functions
 
+* **_import_** - imports a Glide module into the current file as an object
+* **_use_** - imports a Glide module's local scope into the current scope
+
 # Standard Library

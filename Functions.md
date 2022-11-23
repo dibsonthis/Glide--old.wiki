@@ -58,3 +58,63 @@ add_5[10] // 15
 
 Once the required number of arguments are provided, the function gets evaluated and returns a result.
 
+# Overflowing functions
+
+Functions can be loaded with more arguments than required, in which case those arguments would be caught in the _catch variable as a comma separated list:
+
+```c++
+add = [a b] => {
+    if [_catch.length == 0] => {
+        ret a + b
+    }
+
+    res = a + b
+    res += (to_list[_catch] -> std.reduce[+])
+    ret res
+}
+
+add[4 5 1 4 9 2] -> print
+```
+
+# __args_ variable
+
+Functions expose a variable called __args_ which allows you to access all arguments provided to the function as a list:
+
+```c++
+
+func = [a b c] => { print[_args.length] }
+func[1 2 3] // 3
+```
+
+# Closures
+
+Glide supports closures:
+
+```c++
+outer = [] => {
+  x = 12
+  inner = [] => {
+    ret x
+  }
+  ret inner
+}
+
+f = outer[]
+f[] // 12
+```
+
+# Recursion
+
+Glide functions can be recursive:
+
+```c++
+fib = [n] => {
+   if [n == 0] => {
+     ret 0
+  }
+  if [n <= 2] => {
+     ret 1
+  }
+  ret fib[n-1] + fib[n-2]
+}
+```

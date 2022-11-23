@@ -51,7 +51,7 @@ x.address // Empty
 
 ### Mutating objects
 
-Objects in Glide are mutable and can their properties can be updated at any time:
+Objects in Glide are mutable and their properties can be updated at any time:
 
 ```
 x.name = "David"

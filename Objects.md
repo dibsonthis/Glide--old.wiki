@@ -4,6 +4,8 @@ Objects in Glide are similar in many aspects to objects found in other languages
 
 ### Creating objects
 
+Objects are created using the @{} syntax. The reason for this distinction, and instead of using {}, is because {} denotes a scoped block of code.
+
 ```
 x = @{
    name: "John"

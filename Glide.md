@@ -6,3 +6,4 @@ This wiki is currently under construction, and will periodically be updated with
 * [Objects](https://github.com/dibsonthis/Glide/wiki/Objects)
 * [Functions](https://github.com/dibsonthis/Glide/wiki/Functions)
 * [Branching](https://github.com/dibsonthis/Glide/wiki/Branching)
+* [Loops](https://github.com/dibsonthis/Glide/wiki/Loops)

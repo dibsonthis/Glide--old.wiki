@@ -1,6 +1,6 @@
 List in Glide are containers that can hold any arbitrary data type.
 
-```javascript
+```c++
 l = [ 1 2 4 "hello" 9 12 @{ count: 4 } [ 4 3 2 ] ]
 ```
 

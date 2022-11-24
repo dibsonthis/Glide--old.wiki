@@ -65,3 +65,37 @@ l = [1 2 3 4]
 
 l -> std.filter[[x i l] => { i < (l.length - 1) }] // [1 2 3]
 ```
+
+### reduce[ func|op list ]
+
+We can reduce a list by applying either an operation or a function to each of its elements, from left to right. Reduce does _not_ mutate the existing list.
+
+```c++
+l = [1 2 3 4]
+
+l -> std.reduce[+] // 10
+```
+
+```c++
+l = [1 2 3 4]
+
+l -> std.reduce[[a b] => { a * b }] // 24
+```
+
+### zip[ func|op list ]
+
+We can join the elements of two lists together to create a new list. Zip does _not_ mutate the existing list.
+
+```c++
+a = [1 2 3 4]
+b = [5 6 7 8]
+
+l -> std.zip[+] // [6 8 10 12]
+```
+
+```c++
+a = [1 2 3 4]
+b = [5 6 7 8]
+
+l -> std.zip[[a b] => { a * b }] // [5 12 21 32]
+```

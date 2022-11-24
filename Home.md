@@ -1,4 +1,6 @@
-This wiki is currently under construction, and will periodically be updated with documentation and when new features are released.
+Welcome to the Glide documentation wiki! Here you will find everything you need to know to start writing Glide programs.
+
+**Disclaimer**: Glide is still a work in progress and by no means a complete language. So this documentation is bound to change as the language is developed.
 
 # Core
 

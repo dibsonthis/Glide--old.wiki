@@ -63,5 +63,5 @@ We can also expose the current list:
 ```c++
 l = [1 2 3 4]
 
-l -> std.map[[x i l] => { i < (l.length - 1) }] // [1 2 3]
+l -> std.filter[[x i l] => { i < (l.length - 1) }] // [1 2 3]
 ```

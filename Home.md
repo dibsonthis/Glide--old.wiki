@@ -51,4 +51,4 @@ Welcome to the Glide documentation wiki! Here you will find everything you need 
 * [map[ func|op list ]](https://github.com/dibsonthis/Glide/wiki/Standard-Library#map-funcop-list-)
 * [filter[ func|op list ]](https://github.com/dibsonthis/Glide/wiki/Standard-Library#filter-funcop-list-)
 * [reduce[ func|op list ]](https://github.com/dibsonthis/Glide/wiki/Standard-Library#reduce-funcop-list-)
-* [zip[ func|op list ]](https://github.com/dibsonthis/Glide/wiki/Standard-Library#zip-funcop-list-)
+* [zip[ func|op list_a list_b ]](https://github.com/dibsonthis/Glide/wiki/Standard-Library#zip-funcop-list-)

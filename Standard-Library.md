@@ -99,3 +99,5 @@ b = [5 6 7 8]
 
 l -> std.zip[[a b] => { a * b }] // [5 12 21 32]
 ```
+
+There are many more functions found in the standard library. These will be documented in time. You can find the exhaustive list inside the **std.gl** file.

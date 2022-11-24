@@ -82,7 +82,7 @@ l = [1 2 3 4]
 l -> std.reduce[[a b] => { a * b }] // 24
 ```
 
-### zip[ func|op list ]
+### zip[ func|op list_a list_b ]
 
 We can join the elements of two lists together to create a new list. Zip does _not_ mutate the existing list.
 

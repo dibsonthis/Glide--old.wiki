@@ -11,7 +11,7 @@ This wiki is currently under construction, and will periodically be updated with
 
 ## Built-in Functions
 
-* **_import[path]_** - imports a Glide module into the current file as an object
+* _import[path]_ - imports a Glide module into the current file as an object
 * **_use[path]_** - imports a Glide module's local scope into the current scope
 * **_print[x]_** - prints to standard out
 * **_type[x]_** - returns a variable's type

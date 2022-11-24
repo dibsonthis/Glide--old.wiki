@@ -2,7 +2,7 @@ A standard library is currently being built (in Glide) for Glide. Below are some
 
 _This section assumes the standard library has been imported as "std"._
 
-### map[func|op list]
+### map[ func|op list ]
 
 We can map through a list and apply either an operation or a function to each element to produce a new list. Map does _not_ mutate the existing list.
 

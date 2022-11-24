@@ -9,6 +9,18 @@ This wiki is currently under construction, and will periodically be updated with
 * [Loops](https://github.com/dibsonthis/Glide/wiki/Loops)
 * [Chaining](https://github.com/dibsonthis/Glide/wiki/Chaining)
 
+## Types
+
+* _int_ - integer type (implemented as a long long)
+* _float_ - float type (implemented as a double)
+* _bool_ - boolean type [true | false]
+* _string_ - string type
+* _list_ - list type ([more information](https://github.com/dibsonthis/Glide/wiki/Lists))
+* _comma_list_ - comma list type, has similarities to the list type but is mainly used when dealing with multiple value injection
+* _object_ - object type ([more information](https://github.com/dibsonthis/Glide/wiki/Objects))
+* _function_ - function type
+* _empty_ - empty type
+
 ## Built-in Functions
 
 * _import[path]_ - imports a Glide module into the current file as an object

@@ -21,6 +21,7 @@ if => {
    x < 10: { print["Lower"] }
    x > 10: { print["Higher"] }
    default: { print["Exact"] }
+}
 ```
 
 # Using If Statements/Blocks to assign variables
